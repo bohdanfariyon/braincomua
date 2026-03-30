@@ -1,7 +1,13 @@
+my_project_profile/
+DevToolsActivePort
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
+# Драйвери та кеш WebDriver Manager
+modules/.wdm/
+**/chromedriver
+
 
 # C extensions
 *.so

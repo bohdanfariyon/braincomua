@@ -1,0 +1,11 @@
+Django>=3.2.4,<3.3
+djangorestframework>=3.12.4,<3.13
+psycopg2>=2.8.6,<2.9
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+webdriver-manager>=4.0.1
+selenium>=4.10.0
+playwright
+playwright-stealth
+asgiref
